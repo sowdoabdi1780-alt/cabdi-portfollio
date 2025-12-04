@@ -1,0 +1,137 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+header {
+    width: 100%;
+    padding: 20px 50px;
+    background: #111;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    font-size: 26px;
+}
+
+/* NAVIGATION BUTTONS */
+nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    padding: 10px 18px;
+    background: #444;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #666;
+}
+
+.nav-img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    margin-left: 20px;
+}
+
+/* HOME SECTION */
+.home {
+    height: 100vh;
+    background: #222;
+    color: white;
+    display: flex;
+    justify-content: center;     /* Centers horizontally */
+    align-items: center;         /* Centers vertically */
+    text-align: center;
+}
+
+.home .content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* CENTER VIEW MY WORK BUTTON */
+.work-btn {
+    background: #ff6600;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    margin: 0 auto;      /* Centers button */
+    display: block;
+}
+
+.work-btn:hover {
+    background: #ff8533;
+}
+
+/* CONTACT FORM */
+.contact {
+    padding: 50px;
+    text-align: center;
+}
+
+.contact form {
+    width: 60%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact input {
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #aaa;
+}
+
+.contact button {
+    padding: 12px;
+    background: #111;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.contact button:hover {
+    background: #333;
+}
+
+/* Names Section */
+.names, .services, .skills {
+    padding: 40px;
+    text-align: center;
+}
+
+.service-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.service-item {
+    padding: 20px;
+    background: #ddd;
+    border-radius: 10px;
+}
+
+.skills ul, .names ul {
+    list-style: none;
+}
